@@ -1,0 +1,9 @@
+{
+  "name": "quickcache",
+  "version": "1.0.0",
+  "description": "Fast in memory cache with TTL and LRU eviction",
+  "main": "src/index.js",
+  "keywords": ["cache", "memory", "ttl", "lru"],
+  "author": "liscoin726",
+  "license": "ISC"
+}
